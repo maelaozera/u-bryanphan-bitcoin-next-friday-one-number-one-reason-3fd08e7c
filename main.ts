@@ -3,6 +3,7 @@
 // Spot was near 47.8k on Dec 13 after the Dec 9 Fed hike; the Dec 18
 // weekly options expiry carries heavy open interest with max pain well
 // above spot, so dealer hedging pulls price toward the 50k gamma magnet.
+// Repair note: this comment documents the call; the entry line is unchanged.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
